@@ -1,27 +1,20 @@
 # Gary Satterwhite
 
-**Technical projects · Product workflows · AI-assisted operations**
+I lead product development for **HometownNIL**, a high school recruiting and name, image, and likeness (NIL) platform. I set priorities, define how the application should work for families and schools, and review changes before they’re merged.
 
-I direct independent, AI-assisted projects: deciding what to build, setting scope and operating rules, and reviewing the results. My portfolio connects product decisions to requirements, application behavior, and documented delivery work.
+## Featured project
 
-## Selected work
+[**HometownNIL — School Recruiting Liaison Program**](https://github.com/garysatterwhite30/technical-project-portfolio/blob/main/case-studies/hometownnil.md) · July 2026–present
 
-| Project | Explore |
-| --- | --- |
-| **HometownNIL** — high school recruiting and NIL; Recruiting Liaison Program. July 2026–present. | [Product case study](https://github.com/garysatterwhite30/technical-project-portfolio/blob/main/case-studies/hometownnil.md) · [Requirements and acceptance criteria](https://github.com/garysatterwhite30/technical-project-portfolio/blob/main/artifacts/requirements-and-acceptance.md) |
-| **AI workflow organization** — structured intake, task tracking, review, and handoffs | [Workflow case study](https://github.com/garysatterwhite30/technical-project-portfolio/blob/main/case-studies/ai-workflow-organization.md) · [Intake and handoff template](https://github.com/garysatterwhite30/technical-project-portfolio/blob/main/artifacts/intake-and-handoff.md) |
+When a family uses a school’s enrollment link, what should a college recruiter be able to see? The case study explains how I separated a request to join from school confirmation and coach approval of a profile.
 
-**[Open the full portfolio →](https://github.com/garysatterwhite30/technical-project-portfolio)**
+- [User stories and acceptance criteria](https://github.com/garysatterwhite30/technical-project-portfolio/blob/main/artifacts/requirements-and-acceptance.md)
+- [Release planning and support handoff](https://github.com/garysatterwhite30/technical-project-portfolio/blob/main/artifacts/release-and-handoff.md)
 
-## Areas of interest
+[**View my technical project portfolio →**](https://github.com/garysatterwhite30/technical-project-portfolio)
 
-- Translating product workflows into requirements and testable outcomes.
-- Organizing scope, dependencies, documentation, and review.
-- Connecting application behavior with deployment and support needs.
-- Using AI tools within a workflow that keeps human review explicit.
+## How I work
 
-## Technologies represented in the projects
+I make product decisions and review the results. Claude Code and ChatGPT assist with implementation, testing, audits, and documentation.
 
-Next.js · React · TypeScript · Prisma · SQLite · Vitest · GitHub Actions · Markdown · Obsidian
-
-Claude Code and ChatGPT support coding, testing, audits, and drafting. My role is product direction, scope, operating rules, and review. The portfolio labels retrospective work samples; source applications and internal operational records remain private.
+HometownNIL uses Next.js, React, TypeScript, Prisma, SQLite, Auth.js, Stripe, Vitest, and GitHub Actions.
